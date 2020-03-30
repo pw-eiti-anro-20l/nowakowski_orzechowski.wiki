@@ -33,4 +33,4 @@ prawo - h
 
 Graf:
 
-![graph](roshraph.png)
+![graph](lab01/roshraph.png)
