@@ -1,6 +1,6 @@
 # Uruchomienie:
 
-Po przeniesieniu projektu do odpowiedniego folderu otworzyć nowy terminal i napisać:
+Po przeniesieniu projektu do odpowiedniego folderu otworzyć nowy terminal i napisać://
 _$ cd ~/catkin_ws_
 _$ source devel/setup.bash_
 _$ roslaunch lab01 lab01.launch_
