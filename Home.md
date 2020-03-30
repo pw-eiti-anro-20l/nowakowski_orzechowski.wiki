@@ -30,3 +30,6 @@ prawo - h
 **lab01/CMakeList.txt** - załącza pliki catkin i moduł pythona dla ros, blokuje wykonanie jeśli brakuje pakietów
 
 **lab01/package.xml** - zawiera podstawowe informacje o pakiecie i określa zależności odpowiedzialne za budowanie projektu, pliki wykonywalne itd.
+
+Graf:
+
