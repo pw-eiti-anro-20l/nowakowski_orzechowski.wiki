@@ -31,6 +31,14 @@ prawo - h
 
 **lab01/package.xml** - zawiera podstawowe informacje o pakiecie i określa zależności odpowiedzialne za budowanie projektu, pliki wykonywalne itd.
 
-Graf:
+# Graf:
 
 ![graph](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab01/rosgraph.png)
+
+# Struktura:
+
+**/controller, /sim** - nodes
+
+**/turtle1/cmd_vel** - topics
+
+Węzły (nodes) komunikują się między sobą za pomocą tematu (topic)
