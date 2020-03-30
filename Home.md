@@ -33,4 +33,4 @@ prawo - h
 
 Graf:
 
-![graph](lab01/roshraph.png)
+![graph](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab01/rosgraph.png)
