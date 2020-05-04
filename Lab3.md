@@ -46,4 +46,4 @@ _$  roslaunch zad3 YesKDL.launch - nowy terminal
 # Wykresy:
 
 ![w1](https://raw.githubusercontent.com/nowaq99/xyz/master/a.bmp)
-![w2](https://raw.githubusercontent.com/nowaq99/xyz/master/b.bmp)
+![w2](https://raw.githubusercontent.com/nowaq99/xyz/master/d.bmp)
