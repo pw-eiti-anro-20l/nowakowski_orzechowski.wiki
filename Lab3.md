@@ -34,3 +34,7 @@ _$  roslaunch zad3 YesKDL.launch - nowy terminal
 * **dh_data.json** - uruchamia nieruchomy model robota
 * **restrictions.json** - uruchamia nieruchomy model robota
 * **urdf.yaml** - uruchamia nieruchomy model robota
+
+# Robot:
+
+![robot](https://raw.githubusercontent.com/nowaq99/xyz/master/Nowy%20obraz%20mapy%20bitowej.bmp)
