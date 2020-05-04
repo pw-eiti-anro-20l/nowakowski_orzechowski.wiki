@@ -38,3 +38,7 @@ _$  roslaunch zad3 YesKDL.launch - nowy terminal
 # Robot:
 
 ![robot](https://raw.githubusercontent.com/nowaq99/xyz/master/Nowy%20obraz%20mapy%20bitowej.bmp)
+
+# Graf:
+
+![graph](https://raw.githubusercontent.com/nowaq99/xyz/master/ss.bmp)
