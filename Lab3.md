@@ -14,11 +14,11 @@ _$ source devel/setup.bash_
 
 _$  roslaunch zad3 joints_blocked.launch
 
-_$  roslaunch zad3 joints_movable.launch
+_$  roslaunch zad3 joints_movable.launch - nowy terminal
 
-_$  roslaunch zad3 NoKDL.launch
+_$  roslaunch zad3 NoKDL.launch - nowy terminal
 
-_$  roslaunch zad3 YesKDL.launch
+_$  roslaunch zad3 YesKDL.launch - nowy terminal
 
 # Pliki:
 
