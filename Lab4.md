@@ -55,3 +55,17 @@ _$ rosservice call /oint_control_srv "{x: 0.0, y: 0.0, z: 0.0, qx: 0.0, qy: 0.0,
 * Oint:
 
 ![oint_g](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/102697352_911189532637718_7001461334374088704_n.png)
+
+* Jint:
+
+![jint_g](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/101528565_563963184306115_7664821017516179456_n.png)
+
+# Działanie:
+
+* Oint:
+
+![oint](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/101370507_664291101088973_8970093078060728320_n.png)
+
+* Jint:
+
+![jint](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/102601901_292620018798005_1656198793030270976_n.png)
