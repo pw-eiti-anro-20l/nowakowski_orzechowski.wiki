@@ -1,5 +1,5 @@
 # Opis:
-Na laboratoriach czwartych były 2 zadania do wykonania. W pierwszym trzeba było wykonać węzeł interpolujacy trajektorię w przestrzeni konfiguracyjnej, a w drugim węzeł, który generował pozycje pewnego układu w przestrzeni operacyjnej
+Na laboratoriach czwartych były 2 zadania do wykonania. W pierwszym trzeba było wykonać węzeł interpolujący trajektorię w przestrzeni konfiguracyjnej, a w drugim węzeł, który generował pozycje pewnego układu w przestrzeni operacyjnej.
 
 # Uruchamianie:
 Pierwsza konsola:
