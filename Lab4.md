@@ -66,6 +66,33 @@ _$ rosservice call /oint_control_srv "{x: 0.0, y: 0.0, z: 0.0, qx: 0.0, qy: 0.0,
 
 ![oint](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/101370507_664291101088973_8970093078060728320_n.png)
 
+Na rysunku widzimy przemieszczony układ współrzędnych i trajektorię po której się przemieścił. Układ nie jest związany z robotem.
+
 * Jint:
 
 ![jint](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/102601901_292620018798005_1656198793030270976_n.png)
+
+![xd](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/screeny/JOINT.png) 
+
+Na rysunkach widzimy trajektorie przemieszczenia się końcówki robota, obliczona interpolacją liniową w pierwszym przypadku i trapezową w drugim. Obie metody dobrze radzą sobie z tym zadaniem.
+
+* Testy
+
+Za pomocą rqt_plot wykonano testy dla ruchów przy interpolacji liniowej:
+![a](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/screeny/rqtointlinecmd.png)
+
+Przy ostatnim ruchu:
+![s](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/screeny/rqtoint1.png)
+
+![e](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/screeny/rqtointrviz.png)
+
+Oraz przy interpolacji trapezowej:
+![d](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/screeny/rqtointsplinecmd.png)
+
+![d](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/screeny/rqtointspline1.png)
+
+![ff](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/screeny/rqtointsplinerviz.png)
+
+Porównując wykresy można zauważyć, że w przypadku interpolacji liniowej wartości zmieniają się liniowo, a w przypadku trapezowej, liniowość nie jest zachowana. Są to cechy charakteryzujące te metody.
+
+Podczas pacy zauważyliśmy, że częstotliwość publikowania się różni od zadanej. Jest to spowodowane tym, że nie jest to system czasu rzeczywistego, a równolegle z tym działają też inne wątki, które mogą to zakłócać.
