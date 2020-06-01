@@ -26,7 +26,7 @@ _$ rosservice call /oint_control_srv "{x: 0.0, y: 0.0, z: 0.0, qx: 0.0, qy: 0.0,
 
 *(zamiast 'linear' może być 'spline')
 
-#Pliki:
+# Pliki:
 
 * config/urdf_params.yaml - zawiera przeliczone paramatry DH na reprezentacje przystosowaną do URDF.
 
@@ -49,3 +49,9 @@ _$ rosservice call /oint_control_srv "{x: 0.0, y: 0.0, z: 0.0, qx: 0.0, qy: 0.0,
 * srv/oint.srv - określa request w service typu oint
 
 * urdf/robot2.xacro - zawiera opis badanego robota w rviz
+
+# Struktura:
+
+* Oint:
+
+![oint_g](https://github.com/pw-eiti-anro-20l/nowakowski_orzechowski/blob/master/lab4/102697352_911189532637718_7001461334374088704_n.png)
